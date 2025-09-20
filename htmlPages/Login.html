@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../css/all.min.css">
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/media-quary.css">
+</head>
+
+<body>
+  <section id="header" >
+    <div class="container h-100 d-flex justify-content-center align-items-center">
+      <div class="registar shadow-lg">
+        <h1 class="text-center py-3">Smart Login System</h1>
+        <form action="" id="myForm">
+          <div class="email position-relative">
+
+            <input type="email" name="email" placeholder="Enter your email" class="w-100"id="email">
+            <span class="position-absolute  "><i class="fa-solid fa-envelope "></i></span>
+          </div>
+          <div class="password position-relative">
+            <input type="password" name="password" placeholder="Enter your passowrd" class="w-100 my-3 " id="pass">
+           <span class="position-absolute"><i class="fa-solid fa-unlock-keyhole"></i></span>
+          </div>
+          <button class=" w-100 my-3" type="submit" id="login"><a >Login </a></button>
+        </form>
+        <div class="error text-center py-2 d-none">
+          <span class="text-danger fw-bolder" >incorrect email or password</span>
+        </div>
+        <p class=" text-center">Don’t have an account? <a href="../index.html">Sign Up</a></p>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="../js/login.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+:root {
+  --bg-color: #01111f;
+  --heading-colorB: black;
+  --color-borderInput: #b6b6b6c6;
+  --color-borderButton: #47828f;
+  --color-placeholder: rgba(0, 0, 0, 0.8);
+  --color-focusinput: #80bdff;
+  --color-BtnHome: #1b2629;
+  --color-BtnHome-hover: #fff;
+  --bg-content-color: #fff;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.registar p a {
+  display: inline-block;
+  transform: translateY(0);
+  transition: transform 0.5s;
+}
+.registar p a:hover {
+  text-decoration: underline;
+  color: #56d7ee;
+  transform: translateY(-5px);
+}
+.registar p {
+  font-size: 18px;
+  padding: 5px;
+}
+
+#header {
+  background-color: var(--bg-color);
+  height: 100vh;
+  font-family: "Titillium Web", sans-serif;
+}
+#header .registar {
+  background-color: var(--bg-content-color);
+  width: 100%;
+  padding: 50px;
+  border-radius: 15px;
+}
+#header .registar h1 {
+  color: var(--heading-colorB);
+  font-size: 23px;
+  text-wrap: balance;
+  font-weight: 500;
+}
+.registar p {
+  color: #909090;
+  font-size: 15px;
+  font-weight: 400;
+}
+#header .registar input,
+#header .registar button {
+  background-color: transparent;
+}
+#header .registar input {
+  border: 1.5px solid var(--color-borderInput);
+  outline: none;
+  border-radius: 15px;
+  padding: 13px 50px 13px 20px;
+}
+#header .registar input:focus {
+  border-color: #56d7ee;
+  color: black;
+  box-shadow: 0 0 0 0.2rem #56d7ee02;
+}
+#header .registar button {
+  border: 1.5px solid;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 7px;
+  background-color: #39c7e0;
+  outline: none;
+  border-top-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  transform: translateY(0px);
+  transition: transform 0.5s;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.203);
+}
+#header .registar button:hover {
+  transform: translateY(-5px);
+}
+#header .registar input::placeholder {
+  color: var(--color-placeholder);
+  padding: 0 5px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.my-nav {
+  font-family: "Titillium Web", sans-serif;
+  background-color: #333;
+}
+.my-nav a {
+  font-size: 25px;
+  font-weight: 400;
+  color: #ffff;
+}
+.my-nav a:hover {
+  color: #fff;
+}
+.my-nav .myBtn {
+  color: var(--color-BtnHome);
+  border: 2px solid #d1475360;
+  padding: 5px 15px;
+  background-color: transparent;
+  border-radius: 10px;
+  transition: color 0.5s;
+}
+.my-nav .myBtn:hover {
+  background-color: #bb0820;
+  color: #fff;
+}
+.my-nav .my-icon {
+  background-image: url(../imges/download.svg);
+}
+.my-nav .bt {
+  border-color: rgba(255, 255, 255, 0.563);
+}
+.home .content {
+  font-weight: 500;
+  color: #444;
+}
+/* 
+index
+*/
+.errorrr {
+  font-size: 12px;
+  padding: 5px;
+}
+.email span,
+.passwLog span {
+  right: 20px;
+  top: 10px;
+}
+.password span {
+  right: 20px;
+  top: 25px;
+}
+.namee span {
+  right: 20px;
+  top: 8px;
+  font-size: 20px;
+}
+.emailLog span {
+  right: 20px;
+  top: 20px;
+}
+span i:hover {
+  color: #39c7e0;
+}
+.ssp {
+  color: #333;
+}
+.home {
+  background-color: #f4f6f9;
+  height: 100vh;
+}
+#header .registar input:focus + span i {
+  color: #39c7e0;
+}

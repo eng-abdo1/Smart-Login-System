@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SignUp</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media-quary.css">
+</head>
+
+<body>
+  <section id="header">
+    <div class="container h-100 d-flex justify-content-center align-items-center">
+      <div class="registar shadow-lg">
+        <h1 class="text-center py-3 ">Smart Login System</h1>
+        <form action="" id="myForm">
+          <div class="namee position-relative">
+            <input type="text" name="userName" placeholder="Enter your name" class="w-100 myinput" id="nameInput">
+             <span class="position-absolute"><i class="fa-solid fa-circle-user "></i></span>
+          </div>
+           <div class="emailLog position-relative">
+             <input type="email" name="email" placeholder="Enter your email" class="w-100 my-2 myinput" id="emailInput">
+            <span class="position-absolute  "><i class="fa-solid fa-envelope "></i></span>
+           </div>
+          <div class="errror-email alert alert-danger d-none errorrr">
+            Please enter valid email address!
+          </div>
+          <div class="passwLog position-relative">
+            <input type="password" name="password" placeholder="Enter your passowrd" class="w-100 myinput" id="passwordInput">
+            <span class="position-absolute"><i class="fa-solid fa-unlock-keyhole"></i></span>
+          </div>
+           <div class="errror-pass alert alert-danger mt-1 errorrr d-none">
+            Must be 8 or more characters and containe at least 1 number and 1 special character
+          </div>
+          <div class="txt-invalid py-3 text-center text-danger fw-bolder d-none invalidate ">
+            <span >All inputs is required &valid</span><i class="fa-solid fa-xmark ps-1"></i>
+          </div>
+           <div class="txt-invalid validatee py-3 text-center text-success fw-bolder d-none">
+            <span>Success</span><i class="fa-solid fa-check ps-1"></i>
+          </div>
+            <div class="txt-invalid py-3 text-center text-danger fw-bolder d-none" id="checkEmail">
+            <span >Email already exists</span>
+          </div>
+          <button class=" w-100 my-4" id="sign" type="submit">Sign Up </button>
+        </form>
+        <p class=" text-center">Already have an account? <a href="htmlPages/Login.html">Login</a></p>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="js/script.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
